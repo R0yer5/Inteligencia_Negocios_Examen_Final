@@ -1,0 +1,68 @@
+PREDICCIONES SOBRE dataset/test
+============================================================
+[OK ] alicate_test_000.png                real=alicate         pred=alicate
+[OK ] alicate_test_001.png                real=alicate         pred=alicate
+[OK ] alicate_test_002.png                real=alicate         pred=alicate
+[OK ] alicate_test_003.png                real=alicate         pred=alicate
+[OK ] alicate_test_004.png                real=alicate         pred=alicate
+[ERR] alicate_test_005.png                real=alicate         pred=martillo
+[OK ] alicate_test_006.png                real=alicate         pred=alicate
+[OK ] alicate_test_007.png                real=alicate         pred=alicate
+[OK ] alicate_test_008.png                real=alicate         pred=alicate
+[OK ] alicate_test_009.png                real=alicate         pred=alicate
+[OK ] destornillador_test_000.png         real=destornillador  pred=destornillador
+[OK ] destornillador_test_001.png         real=destornillador  pred=destornillador
+[ERR] destornillador_test_002.png         real=destornillador  pred=martillo
+[OK ] destornillador_test_003.png         real=destornillador  pred=destornillador
+[OK ] destornillador_test_004.png         real=destornillador  pred=destornillador
+[OK ] destornillador_test_005.png         real=destornillador  pred=destornillador
+[OK ] destornillador_test_006.png         real=destornillador  pred=destornillador
+[OK ] destornillador_test_007.png         real=destornillador  pred=destornillador
+[OK ] destornillador_test_008.png         real=destornillador  pred=destornillador
+[OK ] destornillador_test_009.png         real=destornillador  pred=destornillador
+[OK ] llave_inglesa_test_000.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] llave_inglesa_test_001.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] llave_inglesa_test_002.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] llave_inglesa_test_003.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] llave_inglesa_test_004.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] llave_inglesa_test_005.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] llave_inglesa_test_006.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] llave_inglesa_test_007.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] llave_inglesa_test_008.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] llave_inglesa_test_009.png          real=llave_inglesa   pred=llave_inglesa
+[OK ] martillo_test_000.png               real=martillo        pred=martillo
+[OK ] martillo_test_001.png               real=martillo        pred=martillo
+[OK ] martillo_test_002.png               real=martillo        pred=martillo
+[OK ] martillo_test_003.png               real=martillo        pred=martillo
+[OK ] martillo_test_004.png               real=martillo        pred=martillo
+[OK ] martillo_test_005.png               real=martillo        pred=martillo
+[OK ] martillo_test_006.png               real=martillo        pred=martillo
+[OK ] martillo_test_007.png               real=martillo        pred=martillo
+[OK ] martillo_test_008.png               real=martillo        pred=martillo
+[OK ] martillo_test_009.png               real=martillo        pred=martillo
+
+Accuracy: 0.950  (38/40)
+
+Matriz de confusión (filas = real, columnas = predicción):
+                     alicate destornillad llave_ingles     martillo
+alicate                    9            0            0            1
+destornillador             0            9            0            1
+llave_inglesa              0            0           10            0
+martillo                   0            0            0           10
+
+                precision    recall  f1-score   support
+
+       alicate       1.00      0.90      0.95        10
+destornillador       1.00      0.90      0.95        10
+ llave_inglesa       1.00      1.00      1.00        10
+      martillo       0.83      1.00      0.91        10
+
+      accuracy                           0.95        40
+     macro avg       0.96      0.95      0.95        40
+  weighted avg       0.96      0.95      0.95        40
+
+Inventario detectado por el modelo:
+  alicate        : 9
+  destornillador : 9
+  llave_inglesa  : 10
+  martillo       : 12

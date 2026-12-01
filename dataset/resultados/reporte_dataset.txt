@@ -1,0 +1,15 @@
+﻿Clase            Train   Test  Total
+------------------------------------
+alicate             20     10     30
+destornillador      20     10     30
+llave_inglesa       20     10     30
+martillo            20     10     30
+------------------------------------
+TOTAL               80     40    120
+
+Validaciones:
+  Mismas clases en train y test: True
+  Número de clases = 4: True
+  Mínimo 4 train y 2 test por clase: True
+  Imágenes duplicadas exactas: 0
+  Imágenes inválidas: 0

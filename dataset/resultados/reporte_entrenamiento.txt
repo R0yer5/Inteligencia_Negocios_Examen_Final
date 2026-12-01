@@ -1,0 +1,5 @@
+﻿Imágenes de entrenamiento: 80  (inválidas descartadas: 0)
+Vector HOG por imagen: 8100 características
+Accuracy validación cruzada (train): 0.863 ± 0.073
+Vectores tras aumento de datos: 320
+Modelo guardado en: modelo\modelo_herramientas.joblib
